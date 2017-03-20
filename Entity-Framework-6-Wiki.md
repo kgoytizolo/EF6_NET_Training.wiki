@@ -48,5 +48,6 @@
   - Project: Business Rules for several apps
   	- Entity-Relationship Diagram:
 ![alt tag](https://github.com/kgoytizolo/EF6_NET_Training/blob/master/Business_Rules_Entity_Relationship_Diagram.jpg?raw=true)
-  	- Tables rules to consider:
+  	- Tables to consider:
+		- Main table: TBL_BUSINESS_RULES
   	- Relationships to consider:
