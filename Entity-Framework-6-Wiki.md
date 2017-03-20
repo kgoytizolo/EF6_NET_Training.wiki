@@ -42,5 +42,6 @@
 ### **Setting up a Database (Entity - Relationship Sample for this project):**
   - Project: Business Rules for several apps
   	- Entity-Relationship Diagram:
+![Business Rules sample ER diagram](![alt tag](https://github.com/kgoytizolo/EF6_NET_Training/blob/master/Business_Rules_Entity_Relationship_Diagram.jpg?raw=true))
   	- Tables rules to consider:
   	- Relationships to consider:
