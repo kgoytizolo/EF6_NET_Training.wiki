@@ -27,11 +27,16 @@
 		- Conceptual Model:	Contains model classes and their relationships. Independent from DB table design.
 		- Storage Model:	DB design model (DB objects: tables, views, sp's, etc)
 		- Mapping:		Information about how conceptual model is mapped to storage model
-	- LINQ to Entities
-	- Entity SQL
-	- Object Service
-	- Entity Client Data Provider
-	- ADO.Net Data Provider
+	- LINQ to Entities:
+		- A query language used to write queries against the object model (instead in the stored procs for example). Returns entities defined in the conceptual model. 
+	- Entity SQL:
+		- Other query language, but more difficult than LINQ to Entities. 
+	- Object Service:
+		- Main entry point for accessing data from the DB and to return it back. Is responsible for materialization (the process of converting data returned from an entity data provider to an entity object structure).
+	- Entity Client Data Provider:
+		- Converts LINQ to Entities / Entity SQL queries into a sql query, which is understood by the underlying database. It communicates with the ADO.NET data provider for sending - retrieving data from the DB.
+	- ADO.Net Data Provider:
+		- This layer communicates with the database using standard ADO.NET
 	
 ### **Entity Framework setup:**
 	- Distributed in 2 places (Entity Framework 5):
