@@ -61,3 +61,10 @@
 		  - TBL_BUSINESS_RULES_TAGS > TBL_BUSINESS_RULES / TLB_TAGS
 		  - TBL_APPLICATION_TECHNOLOGIES > TBL_APPLICATION / TLB_TECHNOLOGIES
 		  - TBL_BUSINESS_RULES_PER_APPLICATION > TBL_BUSINESS_RULES / TBL_APPLICATION
+
+### **Creating an Entity Data Model:**
+  - We started creating a Model that describes entities and the relationships between them. 
+  - Steps:
+  	- Create a new project which target is .NET Framework 4.5.
+  	- Add a new Entity Data Model by right clicking on the project in the solution explorer -> Add -> click New Item and select ADO.NET Entity Data Model.
+  	- For this sample, rename item as "Application" and click "add" button.
