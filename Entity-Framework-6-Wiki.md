@@ -69,8 +69,8 @@
   	- Add a new Entity Data Model by right clicking on the project in the solution explorer -> Add -> click New Item and select ADO.NET Entity Data Model.
   	- For this sample, rename item as "Application" and click "add" button.
   	- The Entity Data Model Wizard will allow you to choose the following options:
-		  - EF Designer from database (Database first approach)
-		  - Empty EF Designer model (model first approach)
-		  - Empty Code First model (Code-First approach)
-		  - Code First from database (Code-First approach)
+                  - EF Designer from database (Database first approach).
+                  - Empty EF Designer model (model first approach).
+                  - Empty Code First model (Code-First approach).
+                  - Code First from database (Code-First approach).
   	- Select the first option "EF Designer from database" and click "Next" to continue with the example.
